@@ -1,6 +1,4 @@
-/* =========================
-   GLOBAL
-========================= */
+/* GLOBAL */
 
 :root {
   --ink: #172b25;
@@ -41,9 +39,7 @@ a {
   margin: auto;
 }
 
-/* =========================
-   NAVBAR
-========================= */
+/* NAVBAR */
 
 header {
   position: sticky;
@@ -126,9 +122,7 @@ header {
   font-size: 18px;
 }
 
-/* =========================
-   HERO SECTION
-========================= */
+/* HERO SECTION */
 
 .hero {
   padding: 72px 0 58px;
@@ -241,9 +235,7 @@ h1 span {
   object-position: center;
 }
 
-/* =========================
-   GENERAL SECTION
-========================= */
+/* GENERAL SECTION */
 
 .section {
   padding: 76px 0;
@@ -273,9 +265,7 @@ h1 span {
   font-size: 16px;
 }
 
-/* =========================
-   IDENTITAS KELOMPOK
-========================= */
+/* IDENTITAS KELOMPOK */
 
 .intro-band {
   background: white;
@@ -322,9 +312,7 @@ h1 span {
   flex-shrink: 0;
 }
 
-/* =========================
-   PENGERTIAN
-========================= */
+/* PENGERTIAN */
 
 .definition {
   background: var(--green);
@@ -387,9 +375,7 @@ h1 span {
   background: #d9e5f1;
 }
 
-/* =========================
-   JENIS GERAK
-========================= */
+/* JENIS GERAK */
 
 .cards {
   display: grid;
@@ -467,9 +453,7 @@ h1 span {
   font-size: 14px;
 }
 
-/* =========================
-   FAKTOR PERKEMBANGAN
-========================= */
+/* FAKTOR PERKEMBANGAN */
 
 .factor-grid {
   display: grid;
@@ -509,9 +493,7 @@ h1 span {
   margin: 0;
 }
 
-/* =========================
-   KESIMPULAN
-========================= */
+/* KESIMPULAN */
 
 .takeaway {
   background: white;
@@ -538,9 +520,7 @@ h1 span {
   color: var(--green);
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
   margin-top: 65px;
@@ -579,9 +559,7 @@ footer {
   gap: 15px;
 }
 
-/* =========================
-   ANIMATION
-========================= */
+/* ANIMATION */
 
 .reveal {
   opacity: 0;
@@ -594,9 +572,7 @@ footer {
   transform: none;
 }
 
-/* =========================
-   RESPONSIVE TABLET
-========================= */
+/* RESPONSIVE TABLET */
 
 @media (max-width: 850px) {
   .links {
@@ -620,9 +596,7 @@ footer {
   }
 }
 
-/* =========================
-   RESPONSIVE MOBILE
-========================= */
+/* RESPONSIVE MOBILE */
 
 @media (max-width: 650px) {
   .wrap {
@@ -720,9 +694,7 @@ footer {
   }
 }
 
-/* =========================
-   SMALL MOBILE
-========================= */
+/* SMALL MOBILE */
 
 @media (max-width: 390px) {
   .team,
@@ -732,5 +704,89 @@ footer {
 
   .hero-actions .btn {
     width: 100%;
+  }
+}
+
+.team {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+}
+
+.team .member {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-width: 0;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(111, 150, 92, 0.18);
+  line-height: 1.4;
+}
+
+.team .avatar {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.member-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.member-name {
+  display: block;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.member-nim {
+  display: block;
+  color: #6f965c;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+@media (min-width: 768px) {
+  .team {
+    gap: 14px;
+  }
+
+  .team .member {
+    padding: 15px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team .member {
+    gap: 11px;
+    padding: 12px;
+  }
+
+  .team .avatar {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .member-name {
+    font-size: 0.94rem;
+  }
+
+  .member-nim {
+    font-size: 0.82rem;
   }
 }
